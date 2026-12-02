@@ -31,7 +31,7 @@ const TaskList = () => {
    if (name === "") {
     return toast.error("Input cannot be empty");
    }
-   //  // Make API call to add a new task to the database
+    // Make API call to add a new task to the database
 
    try {
     // Add task to the database  
